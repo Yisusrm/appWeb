@@ -2,3 +2,29 @@ h1{
     color: pink;
     text-align: center;
 }
+.menu{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
+    background-color: #f5fda9;
+    padding: 0px;
+    margin: 0px;
+}
+.menu li{
+    margin: 1px;
+    padding: 1px;
+}
+.menu li a{
+    padding: 15px 25px;
+    display: block;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    font-size: 20px;
+    transition: all 0.3s ease;
+}
+.menu li a:hover{
+    color: rgb(100, 115, 255);
+    background-color: rgb(255, 255, 255);
+    border-radius: 5px;
+}
